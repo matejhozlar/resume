@@ -109,7 +109,7 @@ const resumeShared = {
       tags: ["React", "TypeScript", "PostgreSQL"],
       image: "/assets/projects/createrington_new.webp",
       url: "https://createrington.com",
-      repo: "https://github.com/matejhozlar/createrington",
+      repo: "https://github.com/Createrington/app",
     },
     {
       name: "Climbable Ropes for Create Aeronautics",
